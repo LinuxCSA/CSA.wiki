@@ -1,6 +1,6 @@
 ### What is Comprehensive System Accounting?
 
-CSA is a more extensive alternative to existing Linux process accounting packages. It exists as a set of C programs and shell scripts that provide methods for collecting per-process resource usage data, monitoring disk usage, and charging fees to specific login accounts. CSA takes this per-process accounting information and combines it by job identifier (jid) for tracking a group of related processes within system boot uptime periods.
+CSA is a more extensive alternative to existing Linux process accounting packages. It exists as a set of C programs and shell scripts that provide methods for collecting per-process resource usage data, monitoring disk usage, and charging fees to specific login accounts. CSA takes this per-process accounting information and combines it by job identifier (jid) for tracking groups of related processes within system boot uptime periods.
 
 CSA provides the following features which are not available with other Linux accounting packages:
 
