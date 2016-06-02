@@ -1,4 +1,4 @@
-### How to Use CSA Features
+# How to Use CSA Features
 ##How to write a daily or periodic report user exit? 
 The csarun and csaperiod scripts have some comments about this. The shell variables used in these two scripts are available for use within a user exit script. For example, the sorted pacct file is deleted after a successful daily accounting run. If I want to save that file, I could use any of the user exits that are executed after the sorted pacct file is created (see csarun). Here is a simple user exit script to do that:
 
