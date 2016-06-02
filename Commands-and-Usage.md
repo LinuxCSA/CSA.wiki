@@ -7,7 +7,7 @@ What it does
 Usage: `./here_is -a example.of -the "command in action"`
 
 
-`commmand 1`
+`commmand 2`
 
 What it does
 
