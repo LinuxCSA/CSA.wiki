@@ -1,6 +1,17 @@
-# How to Use CSA Features
+## CSA Commands
 
-##How to write a daily or periodic report user exit 
+`commmand 1`
+What it does
+Usage: './here_is -a example.of -the "command in action"`
+
+`commmand 1`
+What it does
+Usage: './anothe -r example.of -a "command in action"`
+
+
+## How to Use CSA Features
+
+###How to write a daily or periodic report user exit 
 The csarun and csaperiod scripts have some comments about this. The shell variables used in these two scripts are available for use within a user exit script. For example, the sorted pacct file is deleted after a successful daily accounting run. If I want to save that file, I could use any of the user exits that are executed after the sorted pacct file is created (see `csarun`). Here is a simple user exit script to do that:
 
 ```
@@ -9,12 +20,12 @@ echo "Copying spacct file to /tmp/spacct"
 cp ${SPACCT} /tmp/spacct
 ```
 
-##How do change the daily or periodic report content
+###How do change the daily or periodic report content
 The `/etc/csa.conf` file has configuration variables for the commands used to create the report sections within the daily and periodic reports. The options for the `csabuild`, `csacrep`, `csadrep` and `csarecy` commands can be changed in `/etc/csa.conf`. These changes are picked up by `csarun` and `csaperiod`. Changing the `csacrep` command options affects the information that is reported in the "CONSOLIDATED INFORMATION REPORT" of the daily report and the first section in the periodic report. Changing the `csadrep` command options affects the information that is reported in the "DAEMON USAGE REPORT" of the daily report.
 
 If you want to keep the default report formats but want additional reports, user exits can be used to generate the additional reports.
 
-##How to try out the different report formats
+###How to try out the different report formats
 The input data needed varies by command. The man pages describe the input and output data files. Typically, a sorted pacct file is needed, followed by binary data generated from that sorted pacct file. For example, if I want another report format for the consolidated information, here's what I could do:
 
 1. Write a user exit as described earlier to save a sorted pacct file
