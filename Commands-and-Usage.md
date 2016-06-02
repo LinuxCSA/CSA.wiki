@@ -1,37 +1,37 @@
 ## CSA Commands
 
-###`csarun`
+##`csarun`
 
 What it does
 
 Usage: `./here_is -a example.of -the "command in action"`
 
 
-`csabuild`
+##`csabuild`
 
 What it does
 
 Usage: `./anothe -r example.of -a "command in action"`
 
-`csacrep`
+##`csacrep`
 
 What it does
 
 Usage: `./anothe -r example.of -a "command in action"`
 
-`csadrep`
+##`csadrep`
 
 What it does
 
 Usage: `./anothe -r example.of -a "command in action"`
 
-`csarecy`
+##`csarecy`
 
 What it does
 
 Usage: `./anothe -r example.of -a "command in action"`
 
-`csaperiod`
+##`csaperiod`
 
 What it does
 
