@@ -1,1 +1,1 @@
-Linux CSA is a community driven fork of the joint effort between Los Alamos National Laboratory (LANL) and SGI to create a port of the original the CRAY IRIX CSA tool for the Linux Operating System. Neither LANL or SGI actively supports this project
+Linux CSA is the result of a joint effort between Los Alamos National Laboratory (LANL) and SGI to port the CRAY IRIX CSA tool to the Linux Operating System. This project is a community driven fork of that code base and is not supported by either orginzation.
