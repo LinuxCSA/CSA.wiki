@@ -10,7 +10,7 @@ cp ${SPACCT} /tmp/spacct
 ```
 
 ##How do change the daily or periodic report content
-The `/etc/csa.conf` file has configuration variables for the commands used to create the report sections within the daily and periodic reports. The options for the `csabuild`, `csacrep`, `csadrep` and `csarecy` commands can be changed in `/etc/csa.conf`. These changes are picked up by csarun and csaperiod. Changing the csacrep command options affects the information that is reported in the "CONSOLIDATED INFORMATION REPORT" of the daily report and the first section in the periodic report. Changing the csadrep command options affects the information that is reported in the "DAEMON USAGE REPORT" of the daily report.
+The `/etc/csa.conf` file has configuration variables for the commands used to create the report sections within the daily and periodic reports. The options for the `csabuild`, `csacrep`, `csadrep` and `csarecy` commands can be changed in `/etc/csa.conf`. These changes are picked up by `csarun` and `csaperiod`. Changing the `csacrep` command options affects the information that is reported in the "CONSOLIDATED INFORMATION REPORT" of the daily report and the first section in the periodic report. Changing the `csadrep` command options affects the information that is reported in the "DAEMON USAGE REPORT" of the daily report.
 
 If you want to keep the default report formats but want additional reports, user exits can be used to generate the additional reports.
 
