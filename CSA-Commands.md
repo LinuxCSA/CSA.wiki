@@ -44,3 +44,18 @@ What it does
 
 Usage: `./anothe -r example.of -a "command in action"`
 
+--
+
+####`csaswitch`
+
+What it does
+
+Usage: `./anothe -r example.of -a "command in action"`
+
+--
+
+####`ja`
+
+What it does
+
+Usage: `./anothe -r example.of -a "command in action"`
