@@ -1,11 +1,12 @@
 ### How to Use CSA Features
-##How to write a daily or periodic report user exit? The csarun and csaperiod scripts have some comments about this. The shell variables used in these two scripts are available for use within a user exit script. For example, the sorted pacct file is deleted after a successful daily accounting run. If I want to save that file, I could use any of the user exits that are executed after the sorted pacct file is created (see csarun). Here is a simple user exit script to do that:
+##How to write a daily or periodic report user exit? 
+The csarun and csaperiod scripts have some comments about this. The shell variables used in these two scripts are available for use within a user exit script. For example, the sorted pacct file is deleted after a successful daily accounting run. If I want to save that file, I could use any of the user exits that are executed after the sorted pacct file is created (see csarun). Here is a simple user exit script to do that:
 
-'''
+```
 #! /bin/sh
 echo "Copying spacct file to /tmp/spacct"
 cp ${SPACCT} /tmp/spacct
-'''
+```
 
 ##How do change the daily or periodic report content
 The /etc/csa.conf file has configuration variables for the commands used to create the report sections within the daily and periodic reports. The options for the csabuild, csacrep, csadrep and csarecy commands can be changed in /etc/csa.conf. These changes are picked up by csarun and csaperiod. Changing the csacrep command options affects the information that is reported in the "CONSOLIDATED INFORMATION REPORT" of the daily report and the first section in the periodic report. Changing the csadrep command options affects the information that is reported in the "DAEMON USAGE REPORT" of the daily report.
