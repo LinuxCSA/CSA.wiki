@@ -17,4 +17,4 @@ How else this different from other Linux accounting packages? Linux has a form o
 
 While the Linux kernel itself monitors the size of the accounting records file (pacct), CSA monitoring of file size takes place outside of the kernel.
 
-Linux CSA is a fork of the original joint effort between Los Alamos National Laboratory (LANL) and SGI where the CRAY IRIX CSA tool was first ported to the Linux Operating System
+Linux CSA is a community driven fork of the joint effort between Los Alamos National Laboratory (LANL) and SGI to create a port of the original the CRAY IRIX CSA tool for the Linux Operating System. Neither LANL or SGI actively supports this project
