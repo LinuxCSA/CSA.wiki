@@ -16,5 +16,3 @@ CSA provides the following features which are not available with other Linux acc
 How else this different from other Linux accounting packages? Linux has a form of process accounting which is similar to SysV/BSD basic process accounting. The set of Linux accounting commands provide similar functionality but have different names and options.
 
 While the Linux kernel itself monitors the size of the accounting records file (pacct), CSA monitoring of file size takes place outside of the kernel.
-
-Linux CSA is a community driven fork of the joint effort between Los Alamos National Laboratory (LANL) and SGI to create a port of the original the CRAY IRIX CSA tool for the Linux Operating System. Neither LANL or SGI actively supports this project
