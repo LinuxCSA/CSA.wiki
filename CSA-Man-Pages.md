@@ -4,7 +4,7 @@ title: Manpage of csacms
 ...
 
 Content-type: text/html
-
+-----------
 csacms
 ======
 
@@ -144,6 +144,7 @@ title: Manpage of csacms
 ...
 
 Content-type: text/html
+-----------
 
 csacms
 ======
@@ -284,6 +285,7 @@ title: 'Manpage of csa\_check'
 ...
 
 Content-type: text/html
+-----------
 
 csa\_check
 ==========
@@ -447,6 +449,7 @@ title: 'Manpage of csa\_halt'
 ...
 
 Content-type: text/html
+-----------
 
 csa\_halt
 =========
@@ -575,6 +578,7 @@ title: 'Manpage of csa\_auth'
 ...
 
 Content-type: text/html
+-----------
 
 csa\_auth
 =========
