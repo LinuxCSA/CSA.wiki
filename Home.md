@@ -18,7 +18,7 @@ once per month)
 - User exits for site specific customization of daily and periodic
 accounting
 - Configurable parameters within the `@sysconfdir@/csa.conf` file
-- User job accounting (`ja`(1) command)
+- User job accounting (`ja` command)
 
 CSA takes this per-process accounting information and combines it by job
 identifier (`jid`) within system boot uptime periods. CSA accounting for
@@ -54,20 +54,20 @@ The CSA commands can only be used with CSA generated accounting records.
 Similarly, the System V accounting commands can only be used with System
 V generated accounting records.
 
-There are four user exits available with the `csarun`(8) daily
+There are four user exits available with the `csarun` daily
 accounting script. There is one user exit available with the
-`csaperiod`(8) periodic accounting script. These user exits allow sites
+`csaperiod` periodic accounting script. These user exits allow sites
 to tailor the daily and periodic run of accounting to their specific
 needs by creating user exit scripts to perform any additional processing
-and to allow for archiving of accounting data. See the `csarun`(8) and
-`csaperiod`(8) man pages for further information.
+and to allow for archiving of accounting data. See the `csarun` and
+`csaperiod` man pages for further information.
 
-CSA provides two user accounting commands, `csacom`(1) and `ja`(1). The
+CSA provides two user accounting commands, `csacom` and `ja`. The
 `csacom` command reads the CSA pacct file and writes selected accounting
 records to standard output. The `ja` command provides job accounting
 information for the current job of the caller. This information is
 obtained from a separate user job accounting file to which the CSA
-daemon writes. See the `csacom`(1) and `ja`(1) man pages for further
+daemon writes. See the `csacom` and `ja` man pages for further
 information.
 
 The `@sysconfdir@/csa.conf` file contains CSA configuration variables.
@@ -75,7 +75,7 @@ These variables are used by the CSA commands.
 
 The `csaswitch` command is used to dynamically configure on or off CSA
 record types, set memory and I/O threshold values, switch the CSA pacct
-file, and provide status information. See the `csaswitch`(8) man page
+file, and provide status information. See the `csaswitch` man page
 for further information.
 
 CSA can be automatically configured on across system reboots using the
@@ -97,7 +97,7 @@ thresholds defined in `@sysconfdir@/csa.conf` as follows:
 5. Run the `/etc/init.d/csa start` command.
 
 This step will be done automatically for subsequent system reboots when
-CSA is configured on via the `chkconfig`(8) utility.  
+CSA is configured on via the `chkconfig` utility.  
 
 FILES
 -----
